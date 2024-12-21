@@ -16,6 +16,9 @@
 
 > - [ ] Resourcepack generator (somewhere far away)  
 
+> - [ ] Block Item / Default  
+> Возможность заполнять заблокированные слоты предметом. У этого предмета будет читаться название, но зато улучшиться механика drag-and-drop (нужно будет вставить гифку, чтобы показать о чем идет речь) 
+
 ---
 
 ### Se also [images](https://github.com/Werckut/CustomInventoryAPI/wiki/Images-%F0%9F%91%8D)
